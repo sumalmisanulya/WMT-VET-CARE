@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Lashura VetCare",
+    "slug": "vetcare-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.vetcare.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.vetcare.mobile"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ac23ccf7-4845-4a5d-9a82-ddf61c95612d"
+      }
+    }
+  }
+}
